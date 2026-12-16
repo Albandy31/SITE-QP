@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin/>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400;1,6..12,500;1,6..12,600&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400;1,6..12,500;1,6..12,600&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400;1,6..12,500;1,6..12,600&display=swap"/></noscript></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400;1,6..12,500;1,6..12,600&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400;1,6..12,500;1,6..12,600&display=swap"/></noscript>
 <link rel="stylesheet" href="/style.css?v=20261111"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Quatre Piliers – Gestion de copropriété"/>
@@ -84,14 +84,14 @@ body.has-fab{padding-bottom:76px}}
       <button class="lang-btn active" data-lang="fr" onclick="setLang('fr')">FR</button>
       <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
     </div>
-    <a class="btn-devis" onclick="openModal()" style="cursor:pointer"><span data-i18n="nav.devis">Soumission gratuite</span></a>
-    <button class="hamburger" id="hamburgerBtn" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    <a href="/contact" class="btn-devis" onclick="openModal();return false" style="cursor:pointer"><span data-i18n="nav.devis">Soumission gratuite</span></a>
+    <button class="hamburger" aria-label="Ouvrir le menu" id="hamburgerBtn" onclick="toggleMenu()"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
 <!-- MOBILE MENU -->
 <div class="mob-menu" id="mobMenu">
-  <button class="mob-close" onclick="toggleMenu()">✕</button>
+  <button class="mob-close" aria-label="Fermer le menu" onclick="toggleMenu()">✕</button>
   <div style="display:flex;background:rgba(42,77,158,.07);border-radius:20px;padding:3px;margin-bottom:12px;width:fit-content">
     <button class="lang-btn active" data-lang="fr" onclick="setLang('fr');toggleMenu()" style="color:var(--muted)">FR</button>
     <button class="lang-btn" data-lang="en" onclick="setLang('en');toggleMenu()" style="color:var(--muted)">EN</button>
@@ -108,7 +108,7 @@ body.has-fab{padding-bottom:76px}}
   <a href="/loi-16" onclick="toggleMenu()"><svg viewBox="0 0 28 28" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l9 3.5v7c0 5-3.5 8-9 10C8.5 22 5 19 5 14.5V7.5L14 4z"/><path d="M10 13.5l3 3 5-5"/></svg> <span data-i18n="nav.law16">Loi 16</span></a>
   <a href="/blog/" onclick="toggleMenu()"><svg viewBox="0 0 28 28" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3.5a2.5 2.5 0 0 1 3.5 3.5L8 19.5 4 21l1.5-4L17 3.5z"/><path d="M9 24h12"/></svg> <span data-i18n="nav.blog">Blog</span></a>
   <a href="/contact" onclick="toggleMenu()"><svg viewBox="0 0 28 28" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="22" height="16" rx="2"/><path d="M3 8l11 7 11-7"/></svg> <span data-i18n="nav.contact">Contact</span></a>
-  <a href="javascript:void(0)" onclick="openModal();toggleMenu()" style="color:var(--gold)"><svg viewBox="0 0 28 28" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="22" height="16" rx="2"/><path d="M3 8l11 7 11-7"/></svg> <span data-i18n="nav.devis.short">Soumission gratuite</span></a>
+  <a href="/contact" onclick="openModal();toggleMenu();return false" style="color:var(--gold)"><svg viewBox="0 0 28 28" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="22" height="16" rx="2"/><path d="M3 8l11 7 11-7"/></svg> <span data-i18n="nav.devis.short">Soumission gratuite</span></a>
 </div>
 
 <!-- PAGE HEADER -->
@@ -117,7 +117,7 @@ body.has-fab{padding-bottom:76px}}
     <div class="lbl">Westmount</div>
     <h1>Gestion de copropriété à Westmount.</h1>
     <p class="page-head-sub">Un gestionnaire de copropriété bilingue pour les syndicats de Westmount, à quelques minutes de notre bureau du boulevard Décarie.</p>
-    <div><a class="btn-primary" onclick="openModal()" style="display:inline-flex;cursor:pointer"><span>Demander ma soumission gratuite</span> →</a></div>
+    <div><a href="/contact" class="btn-primary" onclick="openModal();return false" style="display:inline-flex;cursor:pointer"><span>Demander ma soumission gratuite</span> →</a></div>
   </div>
 </header>
 
@@ -168,7 +168,7 @@ body.has-fab{padding-bottom:76px}}
   <div>
     <h2>Parlons de la gestion de votre copropriété à Westmount.</h2>
     <p>Soumission gratuite et sans engagement. Réponse sous 24 heures ouvrables.</p>
-    <a class="btn-primary" onclick="openModal()" style="display:inline-flex;cursor:pointer"><span>Demander ma soumission gratuite</span> →</a>
+    <a href="/contact" class="btn-primary" onclick="openModal();return false" style="display:inline-flex;cursor:pointer"><span>Demander ma soumission gratuite</span> →</a>
   </div>
 </div>
 
@@ -195,7 +195,7 @@ body.has-fab{padding-bottom:76px}}
 <!-- MODAL DEVIS -->
 <div class="overlay" id="modal">
   <div class="modal">
-    <button class="modal-x" onclick="closeModal()">×</button>
+    <button class="modal-x" aria-label="Fermer" onclick="closeModal()">×</button>
     <h3 data-i18n="modal.title">Soumission gratuite &amp; sans engagement</h3>
     <p style="font-size:14px;color:var(--muted);margin-bottom:24px" data-i18n="modal.sub">Complétez ce formulaire et nous vous répondons sous 24 heures ouvrables.</p>
     <div class="fg"><label data-i18n="form.syndic.full">Nom du syndicat *</label><input data-i18n-ph="ph.syndic.full" placeholder="Ex. : Syndicat Les Érables" type="text"/></div>
@@ -210,7 +210,7 @@ body.has-fab{padding-bottom:76px}}
 <!-- DIAGNOSTIC OVERLAY -->
 <div class="diag-overlay" id="diagOverlay" onclick="if(event.target===this)closeDiagnostic()">
   <div class="diag-wrap">
-    <button class="diag-close-btn" onclick="closeDiagnostic()">✕</button>
+    <button class="diag-close-btn" aria-label="Fermer" onclick="closeDiagnostic()">✕</button>
     <button class="diag-close-btn" onclick="window.open('https://quatrepiliers.ca/diagnostic','_blank')" style="right:auto;left:12px;width:auto;padding:0 10px;border-radius:17px;font-size:13px;gap:4px" title="Ouvrir dans un onglet">↗ Ouvrir</button>
     <iframe id="diagFrame" src="" class="diag-iframe"></iframe>
   </div>
